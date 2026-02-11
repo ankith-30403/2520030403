@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<style>
+    .box {
+        width: 30%;
+        height: 80px;
+        background: lightcoral;
+        display: inline-block;
+        text-align: center;
+    }
+
+    /* This will likely FAIL on a real phone without the meta tag */
+    @media (max-width: 600px) {
+        .box {
+            width: 100%;
+            background: lightgreen;
+        }
+    }
+</style>
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<style>
+    .bar {
+        background: lightgray;
+        padding: 10px;
+        width: 100%;
+    }
+
+    .progress {
+        background: blue;
+        height: 30px;
+        /* Calculated width: full width minus exactly 100 pixels */
+        width: calc(100% - 100px);
+    }
+</style>
+
+<body>
+    <div class="bar">
+        <div class="progress"></div>
+    </div>
+</body>
+
+</html>

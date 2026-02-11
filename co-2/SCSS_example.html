@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<style>
+    /* In SCSS, we nest .box inside .container. 
+     In CSS, we write it like this: */
+    .container {
+        background: #f4f4f4;
+        padding: 20px;
+        display: flex;
+        gap: 10px;
+    }
+
+    .container .box {
+        background: coral;
+        color: white;
+        padding: 15px;
+        flex: 1;
+        text-align: center;
+    }
+
+    /* SCSS Variables $primary-color: coral; */
+</style>
+
+<body>
+    <div class="container">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+    </div>
+</body>
+
+</html>

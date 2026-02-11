@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<style>
+    li {
+        padding: 10px;
+        margin: 5px;
+        list-style: none;
+        border: 2px solid grey;
+    }
+
+    /* The Math Logic */
+    li:nth-child(even) {
+        background: #e0f0ff;
+    }
+
+    /* Every 2nd item */
+    li:nth-child(1) {
+        font-weight: bold;
+    }
+
+    /* Only the first */
+    li:nth-child(-n+3) {
+        border-color: green;
+    }
+
+    /* The first 3 items */
+    li:nth-child(n+4) {
+        color: red;
+    }
+
+    /* Item 4 and onwards */
+</style>
+
+<body>
+    <ul>
+        <li>Item 1 (Bold, Green Border)</li>
+        <li>Item 2 (Blue BG, Green Border)</li>
+        <li>Item 3 (Green Border)</li>
+        <li>Item 4 (Blue BG, Red Text)</li>
+        <li>Item 5 (Red Text)</li>
+        <li>Item 6 (Blue BG, Red Text)</li>
+    </ul>
+</body>
+
+</html>

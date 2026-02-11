@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+    .box {
+        width: 30%;
+        height: 80px;
+        margin: 1%;
+        background: lightcoral;
+        display: inline-block;
+        text-align: center;
+        line-height: 80px;
+    }
+
+    /* Tablet: Width 720px or less */
+    @media (max-width: 720px) {
+        .box {
+            width: 45%;
+            background: blue;
+            color: white;
+        }
+    }
+
+    /* Mobile: Width 480px or less */
+    @media (max-width: 480px) {
+        .box {
+            width: 98%;
+            background: lightgreen;
+            color: black;
+        }
+    }
+</style>
+<div class="box">1</div>
+<div class="box">2</div>
+<div class="box">3</div>
+
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<style>
+    .scope {
+        --bg: #ffcc00;
+        /* Local variable */
+        --sz: 100px;
+        padding: 20px;
+    }
+
+    .box {
+        width: var(--sz);
+        height: var(--sz);
+        background: var(--bg);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+</style>
+
+<body>
+    <div class="scope">
+        <div class="box">Local</div>
+    </div>
+</body>
+
+</html>

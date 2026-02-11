@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h3>Register</h3>
+    <form action="success.html" method="post">
+        <input type="text" placeholder="Name" required autofocus><br>
+        <input type="email" placeholder="Email" required><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="g">M <input type="radio" name="g">F<br>
+
+        <label>Skills:</label>
+        <input type="checkbox">FWD <input type="checkbox">DSA<br>
+
+        <select>
+            <option>CSE</option>
+            <option>AI&DS</option>
+        </select><br>
+        <input type="number" placeholder="Marks" min="10" max="100"><br>
+        <input type="tel" placeholder="Phone" pattern="[0-9]{10}" required><br>
+        <input type="file" accept=".jpg"><br>
+
+        <button type="submit">Go</button>
+        <button type="reset">X</button>
+    </form>
+</body>
+
+</html>

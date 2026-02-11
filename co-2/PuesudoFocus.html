@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<style>
+    input {
+        padding: 10px;
+        border: 1px solid #ccc;
+        outline: none;
+        /* Removes the default browser ring */
+        transition: 0.3s;
+    }
+
+    /* Another way: Glowing shadow effect */
+    input:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 8px rgba(0, 123, 255, 0.5);
+    }
+</style>
+
+<body>
+    <input type="text" placeholder="I glow when focused!">
+</body>
+
+</html>

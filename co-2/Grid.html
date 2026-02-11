@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<style>
+    .grid {
+        display: grid;
+        /* repeat(count, size) is a shorthand for 1fr 1fr 1fr */
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        padding: 10px;
+        border: 2px solid #000;
+    }
+
+    .box {
+        background: lightgreen;
+        padding: 20px;
+        text-align: center;
+    }
+</style>
+<div class="grid">
+    <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+    <div class="box">4</div>
+    <div class="box">5</div>
+    <div class="box">6</div>
+</div>
+
+</html>
